@@ -211,16 +211,11 @@
 const PLAN = [
   { id:1, title:"Lower A", subtitle:"Squat and hip", color:"#4caf78", groups:[
     { warm:true, exercises:[
-      {id:"d1-w1",name:"Foot/toe balance",reps:"1–2 min"},
       {id:"d1-w2",name:"Hip CARs",reps:"5 each way"},
       {id:"d1-w3",name:"Nerve sliders",reps:"10 each leg"},
       {id:"d1-w4",name:"Dead bugs",sets:2,reps:"8 each"},
       {id:"d1-w5",name:"Banded lateral walks",reps:"10–15 each way"},
       {id:"d1-w6",name:"Hip airplanes",reps:"5 each",note:"L first"},
-      {id:"d1-w7",name:"Thoracic rotations",reps:"8 each"},
-      {id:"d1-w8",name:"Wall slides",reps:"10"},
-      {id:"d1-w9",name:"Y-raises",reps:"12"},
-      {id:"d1-w10",name:"KB swings",sets:2,reps:"10"},
       {id:"d1-w11",name:"Deep squat hold",reps:"60 sec"},
     ]},
     { exercises:[ {id:"d1-1",name:"Side plank, top leg raise",sets:3,reps:"8–10 each",note:"R first"} ]},
@@ -231,30 +226,32 @@ const PLAN = [
     { pair:true, rest:90, exercises:[
       {id:"d1-4",name:"Copenhagen plank",sets:3,reps:"8–12 each"},
       {id:"d1-5",name:"Cossack squat",sets:3,reps:"5 each",weight:"10kg"},
+      {id:"d1-10",name:"Suitcase carry",reps:"20–30m each side",note:"during rest · heavier L"},
     ]},
     { pair:true, rest:120, exercises:[
       {id:"d1-6",name:"Single-leg glute bridge",sets:3,reps:"10 each"},
       {id:"d1-7",name:"Nordic curls",sets:2,reps:"3",angle:"40",note:"slow eccentric"},
+      {id:"d1-14",name:"Suitcase carry",reps:"20–30m each side",note:"during rest · heavier L"},
     ]},
     { pair:true, rest:60, exercises:[
       {id:"d1-8",name:"Back extensions",sets:3,reps:"10"},
       {id:"d1-9",name:"QL raises",sets:3,reps:"10 each"},
     ]},
+    { pair:true, exercises:[
+      {id:"d1-12",name:"Prone Y-raise",sets:2,reps:"10",note:"light · shoulders down"},
+      {id:"d1-13",name:"Doorway pec stretch",sets:2,reps:"30 sec each"},
+    ]},
     { exercises:[
-      {id:"d1-10",name:"Suitcase carry",sets:3,reps:"20–30m each",note:"heavier L"},
       {id:"d1-11",name:"Slant board calf raises",sets:3,reps:"12–15 each"},
     ]},
   ]},
   { id:2, title:"Upper", subtitle:"Pull and shoulder", color:"#5b8fd4", groups:[
     { warm:true, exercises:[
-      {id:"d2-w1",name:"Hip CARs",reps:"5 each way"},
-      {id:"d2-w2",name:"Nerve sliders",reps:"10 each leg"},
-      {id:"d2-w3",name:"Dead bugs",sets:2,reps:"8 each"},
-      {id:"d2-w4",name:"Banded lateral walks",reps:"10–15 each way"},
       {id:"d2-w5",name:"Thoracic rotations",reps:"8 each"},
       {id:"d2-w6",name:"Wall slides",reps:"10"},
       {id:"d2-w7",name:"Band pull-aparts",reps:"15"},
-      {id:"d2-w8",name:"Y-raises",reps:"12"},
+      {id:"d2-w9",name:"Chin tucks",reps:"10"},
+      {id:"d2-w3",name:"Dead bugs",sets:2,reps:"8 each"},
     ]},
     { pair:true, rest:60, exercises:[
       {id:"d2-1",name:"Side-lying external rotation",sets:2,reps:"12 each",note:"R first · light"},
@@ -265,8 +262,13 @@ const PLAN = [
       {id:"d2-4",name:"Deficit push-ups",sets:3,reps:"10–15",note:"apple boxes"},
     ]},
     { pair:true, rest:120, exercises:[
+      {id:"d2-11",name:"Scap pull-ups",sets:2,reps:"8",note:"2 sec hold · shoulders down"},
       {id:"d2-5",name:"Pull-ups",sets:3,reps:"max"},
       {id:"d2-6",name:"KB overhead press",sets:3,reps:"5"},
+    ]},
+    { pair:true, rest:60, exercises:[
+      {id:"d2-9",name:"Prone Y-raise",sets:3,reps:"10",note:"light · shoulders down"},
+      {id:"d2-10",name:"Doorway pec stretch",sets:2,reps:"30 sec each"},
     ]},
     { pair:true, rest:60, exercises:[
       {id:"d2-7",name:"Side plank, top leg raise",sets:3,reps:"8–10 each",note:"R first"},
@@ -275,23 +277,21 @@ const PLAN = [
   ]},
   { id:3, title:"Lower B", subtitle:"Posterior chain", color:"#d4855b", groups:[
     { warm:true, exercises:[
-      {id:"d3-w1",name:"Foot/toe balance",reps:"1–2 min"},
       {id:"d3-w2",name:"Hip CARs",reps:"5 each way"},
       {id:"d3-w3",name:"Nerve sliders",reps:"10 each leg"},
       {id:"d3-w4",name:"Dead bugs",sets:2,reps:"8 each"},
       {id:"d3-w5",name:"Banded lateral walks",reps:"10–15 each way"},
       {id:"d3-w6",name:"Hip airplanes",reps:"5 each",note:"L first"},
-      {id:"d3-w7",name:"Thoracic rotations",reps:"8 each"},
-      {id:"d3-w8",name:"Wall slides",reps:"10"},
-      {id:"d3-w9",name:"Y-raises",reps:"12"},
-      {id:"d3-w10",name:"KB swings",sets:2,reps:"10"},
       {id:"d3-w11",name:"Deep squat hold",reps:"60 sec"},
     ]},
     { pair:true, rest:90, exercises:[
       {id:"d3-1",name:"Side plank, top leg raise",sets:3,reps:"8–10 each",note:"R first"},
       {id:"d3-2",name:"Single-leg RDL",sets:3,reps:"8 each",weight:"16kg",note:"L first"},
     ]},
-    { rest:120, exercises:[ {id:"d3-3",name:"Nordic curls",sets:3,reps:"3",angle:"40",note:"slow eccentric"} ]},
+    { pair:true, rest:120, exercises:[
+      {id:"d3-3",name:"Nordic curls",sets:3,reps:"3",angle:"40",note:"slow eccentric"},
+      {id:"d3-9",name:"Suitcase carry",reps:"20–30m each side",note:"during rest · heavier L"},
+    ]},
     { pair:true, rest:90, exercises:[
       {id:"d3-4",name:"Back extensions",sets:3,reps:"10"},
       {id:"d3-5",name:"Seated good mornings",sets:3,reps:"8",note:"load behind head"},
@@ -299,14 +299,32 @@ const PLAN = [
     { pair:true, rest:90, exercises:[
       {id:"d3-6",name:"QL raises",sets:3,reps:"10 each"},
       {id:"d3-7",name:"Cossack squat",sets:3,reps:"6 each"},
+      {id:"d3-12",name:"Suitcase carry",reps:"20–30m each side",note:"during rest · heavier L"},
+    ]},
+    { pair:true, exercises:[
+      {id:"d3-10",name:"Prone Y-raise",sets:2,reps:"10",note:"light · shoulders down"},
+      {id:"d3-11",name:"Doorway pec stretch",sets:2,reps:"30 sec each"},
     ]},
     { exercises:[
       {id:"d3-8",name:"ATG split squat",sets:2,reps:"5 each",weight:"BW",note:"pause at bottom"},
-      {id:"d3-9",name:"Suitcase carry",sets:3,reps:"20–30m each",note:"heavier L"},
+    ]},
+  ]},
+  { id:4, optional:true, title:"Kinstretch", subtitle:"Optional · walk days, not before Day 1 or 3", color:"#9b72d4", groups:[
+    { warm:true, exercises:[
+      {id:"d4-w1",name:"CARs: neck, spine, shoulders, hips, ankles",reps:"2–3 slow each"},
+    ]},
+    { exercises:[
+      {id:"d4-1",name:"90-90 hip internal rotation PAILs/RAILs",sets:2,reps:"rounds each",note:"L first"},
+      {id:"d4-2",name:"90-90 hip external rotation PAILs/RAILs",sets:2,reps:"rounds each"},
+      {id:"d4-3",name:"Seated hip flexion lift-offs",sets:2,reps:"5 each",note:"3 sec holds"},
+      {id:"d4-4",name:"Half-kneeling hip flexor PAILs/RAILs",sets:2,reps:"rounds each"},
+      {id:"d4-5",name:"Thoracic extension over roller",reps:"60–90 sec",note:"2–3 spots"},
+      {id:"d4-6",name:"Shoulder external rotation PAILs/RAILs",sets:2,reps:"rounds each",note:"R first"},
+      {id:"d4-7",name:"Ankle CARs + knee-to-wall lift-offs",sets:2,reps:"5 each"},
     ]},
   ]},
 ];
-const DAY_IDS = PLAN.map(d => d.id);
+const DAY_IDS = PLAN.filter(d => !d.optional).map(d => d.id);
 
 let state = { defaults:{}, dayLogs:{}, completions:{}, checked:{}, workoutActive:false, currentDay:null, sessionKey:null, workoutStartTime:null };
 function loadState(){ try{ const s=localStorage.getItem('dan_training_v3'); if(s) state={...state,...JSON.parse(s)}; }catch(e){} }
@@ -336,12 +354,13 @@ function renderHome(){
   document.getElementById('home-subtitle').textContent=`Day ${upNext} up next`;
   const list=document.getElementById('day-list'); list.innerHTML='';
   PLAN.forEach(day=>{
-    const isUp=day.id===upNext, last=lastOf(state.completions[day.id]);
+    const isUp=!day.optional && day.id===upNext, last=lastOf(state.completions[day.id]);
+    const inProg=state.active && state.active.dayId===day.id;
     const card=document.createElement('div');
     card.className='day-card'+(isUp?' up-next':'');
     card.style.borderLeftColor=isUp?day.color:'transparent';
     card.onclick=()=>openDay(day.id);
-    card.innerHTML=`<div class="day-card-top"><div><div class="day-number">Day ${day.id}</div><div class="day-title">${day.title}</div><div class="day-subtitle">${day.subtitle}</div></div>${isUp?`<div class="up-next-badge" style="background:${day.color}">Up Next</div>`:''}</div>${last?`<div class="last-trained"><span>Last trained ${formatDate(last.timestamp)}</span>${last.durationMin!=null?`<span class="last-duration">${formatDuration(last.durationMin)}</span>`:''}</div>`:''}`;
+    card.innerHTML=`<div class="day-card-top"><div><div class="day-number">Day ${day.id}</div><div class="day-title">${day.title}</div><div class="day-subtitle">${day.subtitle}</div></div>${inProg?`<div class="up-next-badge" style="background:${day.color}">In Progress</div>`:(isUp?`<div class="up-next-badge" style="background:${day.color}">Up Next</div>`:'')}</div>${last?`<div class="last-trained"><span>Last trained ${formatDate(last.timestamp)}</span>${last.durationMin!=null?`<span class="last-duration">${formatDuration(last.durationMin)}</span>`:''}</div>`:''}`;
     list.appendChild(card);
   });
 }
@@ -349,14 +368,22 @@ function renderHome(){
 // DAY
 function openDay(dayId){
   const day=PLAN.find(d=>d.id===dayId);
-  state.currentDay=dayId; state.workoutActive=false; state.workoutStartTime=null;
-  state.sessionKey=`${dayId}-${Date.now()}`; state.checked[state.sessionKey]={};
+  state.currentDay=dayId;
+  const resuming = state.active && state.active.dayId===dayId;
+  if(resuming){
+    state.workoutActive=true; state.workoutStartTime=state.active.startTime; state.sessionKey=state.active.sessionKey;
+    if(!state.checked[state.sessionKey]) state.checked[state.sessionKey]={};
+  } else {
+    state.workoutActive=false; state.workoutStartTime=null;
+    state.sessionKey=`${dayId}-${Date.now()}`; state.checked[state.sessionKey]={};
+  }
   const scr=document.getElementById('day-screen'); scr.style.setProperty('--accent',day.color);
   document.getElementById('day-screen-title').textContent=`Day ${day.id} · ${day.title}`;
   const last=lastOf(state.completions[dayId]);
   document.getElementById('day-header-meta').textContent=day.subtitle+(last?` · Last ${formatDate(last.timestamp)}${last.durationMin!=null?', '+formatDuration(last.durationMin):''}`:'');
-  const sb=document.getElementById('btn-start-workout'); sb.style.background=day.color; sb.textContent='Start Workout'; sb.disabled=false; sb.style.opacity='1';
-  const cb=document.getElementById('btn-complete'); cb.style.background=day.color; cb.style.display='none';
+  const sb=document.getElementById('btn-start-workout'); sb.style.background=day.color;
+  sb.textContent=resuming?'In progress':'Start Workout'; sb.disabled=resuming; sb.style.opacity=resuming?'.5':'1';
+  const cb=document.getElementById('btn-complete'); cb.style.background=day.color; cb.style.display=resuming?'block':'none';
   document.getElementById('edit-save-btn').style.background=day.color;
   document.getElementById('log-save-btn').style.background=day.color;
   renderDay(day);
@@ -400,6 +427,7 @@ function goHome(){ showScreen('home'); renderHome(); window.scrollTo(0,0); }
 
 function startWorkout(){
   state.workoutActive=true; state.workoutStartTime=Date.now();
+  state.active={ dayId:state.currentDay, sessionKey:state.sessionKey, startTime:state.workoutStartTime };
   const sb=document.getElementById('btn-start-workout'); sb.textContent='In progress'; sb.disabled=true; sb.style.opacity='.5';
   document.getElementById('btn-complete').style.display='block';
   renderDay(PLAN.find(d=>d.id===state.currentDay)); saveState(); showToast('Workout started');
@@ -427,7 +455,7 @@ function completeDay(){
   (state.completions[state.currentDay]||(state.completions[state.currentDay]=[])).push({timestamp:ts,durationMin:dur});
   const log=getTodayLog(true); log.endTime=ts; log.durationMin=dur;
   delete state.checked[state.sessionKey];
-  state.workoutActive=false; saveState();
+  state.workoutActive=false; state.active=null; saveState();
   const day=PLAN.find(d=>d.id===state.currentDay);
   document.getElementById('summary-duration').textContent=formatDuration(dur??0);
   document.getElementById('summary-day').textContent=`Day ${day.id} · ${day.title}`;
@@ -510,7 +538,9 @@ function escapeHtml(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<'
 
 ['edit-modal','log-modal'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{ if(e.target.id===id) closeModal(id); }));
 
-loadState(); state.workoutActive=false; renderHome();
+loadState(); state.workoutActive=false;
+if(state.active && Date.now()-state.active.startTime > 12*60*60*1000){ state.active=null; saveState(); }
+if(state.active && PLAN.some(d=>d.id===state.active.dayId)){ openDay(state.active.dayId); } else { renderHome(); }
 </script>
 </body>
 </html>
